@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "ਹਾਲੇ ਤੱਕ ਕੋਈ ਬਾਲਣ ਭਰਨਾ ਦਰਜ ਨਹੀਂ ਹੋਇਆ।",
     "tapToAdd": "ਜੋੜਨ ਲਈ + ਬਟਨ ਦਬਾਓ।",
+    "startTripToLog": "ਬਾਲਣ ਦਰਜ ਕਰਨ ਲਈ ਟ੍ਰਿਪ ਸ਼ੁਰੂ ਕਰੋ।",
     "vehicle": "ਵਾਹਨ",
     "machine": "ਮਸ਼ੀਨ",
     "fuelSlipTitle": "ਬਾਲਣ ਸਲਿੱਪ",
@@ -190,6 +191,8 @@
     "photosVideos": "ਫੋਟੋ / ਵੀਡੀਓ",
     "breakdownsTemplate": "ਬ੍ਰੇਕਡਾਊਨ ({{count}})",
     "noBreakdowns": "ਕੋਈ ਬ੍ਰੇਕਡਾਊਨ ਨਹੀਂ।",
+    "fuelTemplate": "ਬਾਲਣ ਐਂਟਰੀ ({{count}})",
+    "noFuel": "ਇਸ ਟ੍ਰਿਪ ਦੀ ਸ਼ੁਰੂਆਤ ਵੇਲੇ ਕੋਈ ਬਾਲਣ ਭਰਨ ਦੀ ਐਂਟਰੀ ਦਰਜ ਨਹੀਂ ਕੀਤੀ ਗਈ।",
     "mediaTemplate": "ਮੀਡੀਆ ({{count}})",
     "noMedia": "ਕੋਈ ਫੋਟੋ ਜਾਂ ਵੀਡੀਓ ਨਹੀਂ।",
     "ongoing": "ਜਾਰੀ ਹੈ"
@@ -317,6 +320,7 @@
       "endTime": "ਸਮਾਪਤੀ ਸਮਾਂ",
       "startLocation": "ਸ਼ੁਰੂਆਤੀ ਸਥਾਨ",
       "endLocation": "ਅੰਤਿਮ ਸਥਾਨ",
+      "fuelFilled": "ਬਾਲਣ ਭਰਿਆ (ਸ਼ੁਰੂਆਤ)",
       "startOdometer": "ਸ਼ੁਰੂਆਤੀ ਓਡੋਮੀਟਰ",
       "endOdometer": "ਅੰਤਿਮ ਓਡੋਮੀਟਰ",
       "totalKm": "ਕੁੱਲ KM",

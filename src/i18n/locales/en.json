@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "No fuel fillings yet.",
     "tapToAdd": "Tap the + button to add one.",
+    "startTripToLog": "Start a trip to log fuel.",
     "vehicle": "Vehicle",
     "machine": "Machine",
     "fuelSlipTitle": "Fuel Slip",
@@ -190,6 +191,8 @@
     "photosVideos": "Photos / Videos",
     "breakdownsTemplate": "Breakdowns ({{count}})",
     "noBreakdowns": "No breakdowns.",
+    "fuelTemplate": "Fuel Entry ({{count}})",
+    "noFuel": "No fuel filling was logged when this trip started.",
     "mediaTemplate": "Media ({{count}})",
     "noMedia": "No photos or videos.",
     "ongoing": "ongoing"
@@ -317,6 +320,7 @@
       "endTime": "End time",
       "startLocation": "Start location",
       "endLocation": "End location",
+      "fuelFilled": "Fuel filled (start)",
       "startOdometer": "Start odometer",
       "endOdometer": "End odometer",
       "totalKm": "Total KM",

@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଇନ୍ଧନ ପୂରଣ ରେକର୍ଡ ହୋଇନାହିଁ।",
     "tapToAdd": "ଯୋଡିବାକୁ + ବଟନ୍ ଦବାନ୍ତୁ।",
+    "startTripToLog": "ଇନ୍ଧନ ଲଗ୍ କରିବାକୁ ଏକ ଟ୍ରିପ୍ ଆରମ୍ଭ କରନ୍ତୁ।",
     "vehicle": "ଗାଡ଼ି",
     "machine": "ମେସିନ୍",
     "fuelSlipTitle": "ଇନ୍ଧନ ସ୍ଲିପ୍",
@@ -190,6 +191,8 @@
     "photosVideos": "ଫଟୋ / ଭିଡିଓ",
     "breakdownsTemplate": "ବ୍ରେକଡାଉନ୍ ({{count}})",
     "noBreakdowns": "କୌଣସି ବ୍ରେକଡାଉନ୍ ନାହିଁ।",
+    "fuelTemplate": "ଇନ୍ଧନ ପ୍ରବେଶ ({{count}})",
+    "noFuel": "ଏହି ଟ୍ରିପ୍ ଆରମ୍ଭ ସମୟରେ କୌଣସି ଇନ୍ଧନ ପୂରଣ ଲଗ୍ ହୋଇନଥିଲା।",
     "mediaTemplate": "ମିଡିଆ ({{count}})",
     "noMedia": "କୌଣସି ଫଟୋ କିମ୍ବା ଭିଡିଓ ନାହିଁ।",
     "ongoing": "ଚାଲିଛି"
@@ -317,6 +320,7 @@
       "endTime": "ଶେଷ ସମୟ",
       "startLocation": "ଆରମ୍ଭ ସ୍ଥାନ",
       "endLocation": "ଶେଷ ସ୍ଥାନ",
+      "fuelFilled": "ଇନ୍ଧନ ପୂରଣ (ଆରମ୍ଭ)",
       "startOdometer": "ଆରମ୍ଭ ଓଡୋମିଟର",
       "endOdometer": "ଶେଷ ଓଡୋମିଟର",
       "totalKm": "ମୋଟ KM",

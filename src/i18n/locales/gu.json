@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "હજુ સુધી કોઈ ઇંધણ ભરવાનું નોંધાયું નથી.",
     "tapToAdd": "ઉમેરવા માટે + બટન દબાવો.",
+    "startTripToLog": "ઇંધણ નોંધવા માટે ટ્રિપ શરૂ કરો.",
     "vehicle": "વાહન",
     "machine": "મશીન",
     "fuelSlipTitle": "ઇંધણ સ્લિપ",
@@ -190,6 +191,8 @@
     "photosVideos": "ફોટા / વિડિઓ",
     "breakdownsTemplate": "ભંગાણ ({{count}})",
     "noBreakdowns": "કોઈ ભંગાણ નથી.",
+    "fuelTemplate": "ઇંધણ એન્ટ્રી ({{count}})",
+    "noFuel": "આ ટ્રિપ શરૂ થઈ ત્યારે કોઈ ઇંધણ ભરવાની નોંધ કરવામાં આવી નહોતી.",
     "mediaTemplate": "મીડિયા ({{count}})",
     "noMedia": "કોઈ ફોટો કે વિડિઓ નથી.",
     "ongoing": "ચાલુ છે"
@@ -317,6 +320,7 @@
       "endTime": "અંતિમ સમય",
       "startLocation": "શરૂઆતનું સ્થાન",
       "endLocation": "અંતિમ સ્થાન",
+      "fuelFilled": "ઇંધણ ભરાયું (શરૂઆત)",
       "startOdometer": "શરૂઆતનું ઓડોમીટર",
       "endOdometer": "અંતિમ ઓડોમીટર",
       "totalKm": "કુલ KM",

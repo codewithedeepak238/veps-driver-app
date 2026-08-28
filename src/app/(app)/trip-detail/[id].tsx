@@ -58,6 +58,7 @@ export default function TripDetailScreen() {
 
   const breakdowns = trip.breakdowns ?? [];
   const media = trip.media ?? [];
+  const fuelFillings = trip.fuelFillings ?? [];
 
   return (
     <SafeAreaView style={styles.safe} edges={['bottom']}>
@@ -105,6 +106,25 @@ export default function TripDetailScreen() {
         </View>
 
         <View style={styles.card}>
+          <Text style={styles.cardTitle}>{t('tripDetail.fuelTemplate', { count: fuelFillings.length })}</Text>
+          {fuelFillings.length === 0 ? (
+            <Text style={styles.muted}>{t('tripDetail.noFuel')}</Text>
+          ) : (
+            fuelFillings.map((f: any) => (
+              <Pressable key={f.id} style={styles.fuelRow} onPress={() => setViewing({ type: 'PHOTO', url: f.slipUrl })}>
+                <Image source={{ uri: f.slipUrl }} style={styles.fuelThumb} />
+                <View style={styles.flex1}>
+                  <Text style={styles.bdReason}>
+                    {f.target === 'VEHICLE' ? t('tripDetail.vehicle') : t('tripDetail.machine')} · {f.liters} L
+                  </Text>
+                  <Text style={styles.bdTime}>{t12(f.filledAt)}</Text>
+                </View>
+              </Pressable>
+            ))
+          )}
+        </View>
+
+        <View style={styles.card}>
           <Text style={styles.cardTitle}>{t('tripDetail.mediaTemplate', { count: media.length })}</Text>
           {media.length === 0 ? (
             <Text style={styles.muted}>{t('tripDetail.noMedia')}</Text>
@@ -146,6 +166,8 @@ const styles = StyleSheet.create({
   bdReason: { fontSize: 14, fontWeight: '700', color: '#0f172a' },
   bdNote: { fontSize: 13, color: '#64748b', marginTop: 1 },
   bdTime: { fontSize: 12, color: '#94a3b8', marginTop: 2 },
+  fuelRow: { flexDirection: 'row', gap: 10, paddingVertical: 8, alignItems: 'center' },
+  fuelThumb: { width: 48, height: 48, borderRadius: 10, backgroundColor: '#e2e8f0' },
   mediaGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   thumb: { width: 88, height: 88, borderRadius: 10, overflow: 'hidden', backgroundColor: '#e2e8f0' },
   thumbImg: { width: '100%', height: '100%' },

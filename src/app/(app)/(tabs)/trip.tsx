@@ -658,6 +658,7 @@ function StartTripFormView({
   const [fuelFilled, setFuelFilled] = useState(false);
   const [fuelModalOpen, setFuelModalOpen] = useState(false);
   const [fuelAdded, setFuelAdded] = useState(false);
+  const [fuelFillingIds, setFuelFillingIds] = useState<string[]>([]);
 
   const startTrip = async () => {
     const missing: string[] = [];
@@ -698,6 +699,7 @@ function StartTripFormView({
         startLongitude: point?.longitude,
         startLocationName: point?.name,
         remarks: remarks.trim() || undefined,
+        fuelFillingIds: fuelFillingIds.length ? fuelFillingIds : undefined,
       });
       onStarted(res.data.data.trip, media); // instant; media uploads in background
     } catch (e: any) {
@@ -810,10 +812,11 @@ function StartTripFormView({
           setFuelModalOpen(false);
           if (!fuelAdded) setFuelFilled(false);
         }}
-        onDone={() => {
+        onDone={(ids) => {
           setFuelModalOpen(false);
           setFuelAdded(true);
           setFuelFilled(true);
+          setFuelFillingIds((prev) => [...prev, ...ids]);
         }}
       />
     </SafeAreaView>
@@ -1183,6 +1186,7 @@ function TripSummaryView({ summary, onDone }: { summary: Summary; onDone: () => 
     [t('trip.summary.endTime'), summary.endTime ? timeStr(summary.endTime) : t('common.dash')],
     [t('trip.summary.startLocation'), summary.startLocationName],
     [t('trip.summary.endLocation'), summary.endLocationName],
+    [t('trip.summary.fuelFilled'), summary.fuelFilledAtStart],
     [t('trip.summary.startOdometer'), summary.startOdometer],
     [t('trip.summary.endOdometer'), summary.endOdometer],
     [t('trip.summary.totalKm'), summary.totalKmRun],

@@ -22,10 +22,15 @@ export default function FuelFillingModal({
   visible,
   onClose,
   onDone,
+  tripId,
 }: {
   visible: boolean;
   onClose: () => void;
-  onDone: () => void;
+  /** Called with the id(s) of the fuel-filling record(s) just created. */
+  onDone: (fuelFillingIds: string[]) => void;
+  /** When set, each fill is attached to this trip immediately (Fuel tab, trip already running).
+   * Omit for the trip-start screen, where the trip doesn't exist yet — it links fills afterward. */
+  tripId?: string;
 }) {
   const { t } = useTranslation();
   const [veh, setVeh] = useState<Entry>(EMPTY);
@@ -69,12 +74,20 @@ export default function FuelFillingModal({
     }
     setBusy(true);
     try {
+      const createdIds: string[] = [];
       for (const en of entries) {
         const uploaded = await uploadFuelSlip(en.slip);
-        await api.post('/driver/fuel-fillings', { target: en.target, liters: en.liters, slipS3Key: uploaded.key, slipUrl: uploaded.url });
+        const res = await api.post('/driver/fuel-fillings', {
+          target: en.target,
+          liters: en.liters,
+          slipS3Key: uploaded.key,
+          slipUrl: uploaded.url,
+          ...(tripId ? { tripId } : {}),
+        });
+        createdIds.push(res.data.data.fuelFilling.id);
       }
       reset();
-      onDone();
+      onDone(createdIds);
     } catch (e: any) {
       Alert.alert(t('fuelModal.couldNotSaveTitle'), apiErrorMessage(e, t('common.pleaseTryAgain')));
       setBusy(false);

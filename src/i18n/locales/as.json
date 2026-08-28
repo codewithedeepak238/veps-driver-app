@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "এতিয়ালৈকে কোনো ইন্ধন ভৰোৱাৰ তথ্য নাই।",
     "tapToAdd": "যোগ কৰিবলৈ + বুটাম টিপক।",
+    "startTripToLog": "ইন্ধন লগ কৰিবলৈ এটা ট্ৰিপ আৰম্ভ কৰক।",
     "vehicle": "বাহন",
     "machine": "মেচিন",
     "fuelSlipTitle": "ইন্ধন স্লিপ",
@@ -190,6 +191,8 @@
     "photosVideos": "ফটো / ভিডিঅ'",
     "breakdownsTemplate": "ব্ৰেকডাউন ({{count}})",
     "noBreakdowns": "কোনো ব্ৰেকডাউন নাই।",
+    "fuelTemplate": "ইন্ধন প্ৰৱিষ্টি ({{count}})",
+    "noFuel": "এই ট্ৰিপ আৰম্ভ হোৱাৰ সময়ত কোনো ইন্ধন ভৰোৱাৰ প্ৰৱিষ্টি লগ কৰা হোৱা নাছিল।",
     "mediaTemplate": "মিডিয়া ({{count}})",
     "noMedia": "কোনো ফটো বা ভিডিঅ' নাই।",
     "ongoing": "চলি আছে"
@@ -317,6 +320,7 @@
       "endTime": "সমাপ্তিৰ সময়",
       "startLocation": "আৰম্ভৰ স্থান",
       "endLocation": "সমাপ্তিৰ স্থান",
+      "fuelFilled": "ইন্ধন ভৰোৱা হৈছে (আৰম্ভ)",
       "startOdometer": "আৰম্ভৰ অডোমিটাৰ",
       "endOdometer": "সমাপ্তিৰ অডোমিটাৰ",
       "totalKm": "মুঠ KM",

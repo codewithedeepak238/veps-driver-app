@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "अद्याप कोणतेही इंधन भरणे नोंदवले नाही.",
     "tapToAdd": "जोडण्यासाठी + बटण दाबा.",
+    "startTripToLog": "इंधन नोंदवण्यासाठी ट्रिप सुरू करा.",
     "vehicle": "वाहन",
     "machine": "मशीन",
     "fuelSlipTitle": "इंधन पावती",
@@ -190,6 +191,8 @@
     "photosVideos": "फोटो / व्हिडिओ",
     "breakdownsTemplate": "बिघाड ({{count}})",
     "noBreakdowns": "कोणताही बिघाड नाही.",
+    "fuelTemplate": "इंधन नोंद ({{count}})",
+    "noFuel": "ही ट्रिप सुरू होताना कोणतीही इंधन भरण्याची नोंद केली गेली नाही.",
     "mediaTemplate": "मीडिया ({{count}})",
     "noMedia": "कोणताही फोटो किंवा व्हिडिओ नाही.",
     "ongoing": "सुरू आहे"
@@ -317,6 +320,7 @@
       "endTime": "शेवटची वेळ",
       "startLocation": "सुरुवातीचे स्थान",
       "endLocation": "शेवटचे स्थान",
+      "fuelFilled": "इंधन भरले (सुरुवात)",
       "startOdometer": "सुरुवातीचा ओडोमीटर",
       "endOdometer": "शेवटचा ओडोमीटर",
       "totalKm": "एकूण KM",

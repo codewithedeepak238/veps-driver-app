@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "ابھی تک کوئی ایندھن بھرنا درج نہیں ہوا۔",
     "tapToAdd": "شامل کرنے کے لیے + بٹن دبائیں۔",
+    "startTripToLog": "ایندھن درج کرنے کے لیے ٹرپ شروع کریں۔",
     "vehicle": "گاڑی",
     "machine": "مشین",
     "fuelSlipTitle": "ایندھن پرچی",
@@ -190,6 +191,8 @@
     "photosVideos": "تصاویر / ویڈیوز",
     "breakdownsTemplate": "خرابیاں ({{count}})",
     "noBreakdowns": "کوئی خرابی نہیں۔",
+    "fuelTemplate": "ایندھن اندراج ({{count}})",
+    "noFuel": "اس ٹرپ کے آغاز پر کوئی ایندھن بھرنے کا اندراج نہیں کیا گیا۔",
     "mediaTemplate": "میڈیا ({{count}})",
     "noMedia": "کوئی تصویر یا ویڈیو نہیں۔",
     "ongoing": "جاری ہے"
@@ -317,6 +320,7 @@
       "endTime": "ختم ہونے کا وقت",
       "startLocation": "ابتدائی مقام",
       "endLocation": "آخری مقام",
+      "fuelFilled": "ایندھن بھرا گیا (شروعات)",
       "startOdometer": "ابتدائی اوڈومیٹر",
       "endOdometer": "آخری اوڈومیٹر",
       "totalKm": "کل KM",

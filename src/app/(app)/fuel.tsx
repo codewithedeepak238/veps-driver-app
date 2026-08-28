@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import {
   ActivityIndicator,
   FlatList,
@@ -13,6 +13,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { useFocusEffect } from 'expo-router';
+import api from '@/lib/api';
 import { useInfiniteList } from '@/lib/useInfiniteList';
 import FuelFillingModal from '@/components/FuelFillingModal';
 
@@ -38,6 +40,18 @@ export default function FuelScreen() {
   );
   const [showAdd, setShowAdd] = useState(false);
   const [preview, setPreview] = useState<Fuel | null>(null);
+  // Fuel can only be logged here while a trip is running — this attaches the
+  // fill straight to that trip (see FuelFillingModal's `tripId` prop).
+  const [activeTripId, setActiveTripId] = useState<string | null>(null);
+
+  useFocusEffect(
+    useCallback(() => {
+      api
+        .get('/driver/trips/context')
+        .then((r) => setActiveTripId(r.data.data.hasActiveTrip ? r.data.data.activeTripId : null))
+        .catch(() => {});
+    }, []),
+  );
 
   return (
     <SafeAreaView style={styles.safe} edges={['bottom']}>
@@ -54,11 +68,19 @@ export default function FuelScreen() {
           onEndReachedThreshold={0.4}
           refreshing={refreshing}
           onRefresh={reload}
+          ListHeaderComponent={
+            !activeTripId ? (
+              <View style={styles.noTripBanner}>
+                <Ionicons name="information-circle" size={18} color="#b45309" />
+                <Text style={styles.noTripBannerText}>{t('fuel.startTripToLog')}</Text>
+              </View>
+            ) : null
+          }
           ListEmptyComponent={
             <View style={styles.empty}>
               <MaterialCommunityIcons name="fuel" size={40} color="#cbd5e1" />
               <Text style={styles.emptyText}>{t('fuel.noneYet')}</Text>
-              <Text style={styles.emptySub}>{t('fuel.tapToAdd')}</Text>
+              <Text style={styles.emptySub}>{activeTripId ? t('fuel.tapToAdd') : t('fuel.startTripToLog')}</Text>
             </View>
           }
           ListFooterComponent={
@@ -95,13 +117,20 @@ export default function FuelScreen() {
         />
       )}
 
-      <Pressable style={styles.fab} onPress={() => setShowAdd(true)}>
-        <LinearGradient colors={['#3b6ef6', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.fabInner}>
-          <Ionicons name="add" size={28} color="#fff" />
-        </LinearGradient>
-      </Pressable>
+      {activeTripId && (
+        <Pressable style={styles.fab} onPress={() => setShowAdd(true)}>
+          <LinearGradient colors={['#3b6ef6', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.fabInner}>
+            <Ionicons name="add" size={28} color="#fff" />
+          </LinearGradient>
+        </Pressable>
+      )}
 
-      <FuelFillingModal visible={showAdd} onClose={() => setShowAdd(false)} onDone={() => { setShowAdd(false); reload(); }} />
+      <FuelFillingModal
+        visible={showAdd}
+        onClose={() => setShowAdd(false)}
+        onDone={() => { setShowAdd(false); reload(); }}
+        tripId={activeTripId ?? undefined}
+      />
       <SlipPreview fuel={preview} onClose={() => setPreview(null)} />
     </SafeAreaView>
   );
@@ -153,6 +182,8 @@ const styles = StyleSheet.create({
   empty: { alignItems: 'center', paddingTop: 90, gap: 6 },
   emptyText: { color: '#64748b', fontSize: 15, fontWeight: '600' },
   emptySub: { color: '#94a3b8', fontSize: 13 },
+  noTripBanner: { flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: '#fffbeb', borderWidth: 1, borderColor: '#fde68a', borderRadius: 12, padding: 12, marginBottom: 12 },
+  noTripBannerText: { flex: 1, color: '#92400e', fontSize: 13, fontWeight: '600' },
   footer: { paddingVertical: 16 },
 
   card: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: '#fff', borderRadius: 14, padding: 12, borderWidth: 1, borderColor: '#eef0f4' },

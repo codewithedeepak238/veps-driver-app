@@ -127,6 +127,7 @@
   "fuel": {
     "noneYet": "এখনো কোনো জ্বালানি ভরা রেকর্ড নেই।",
     "tapToAdd": "যোগ করতে + বোতাম চাপুন।",
+    "startTripToLog": "জ্বালানি লগ করতে একটি ট্রিপ শুরু করুন।",
     "vehicle": "গাড়ি",
     "machine": "মেশিন",
     "fuelSlipTitle": "জ্বালানি স্লিপ",
@@ -190,6 +191,8 @@
     "photosVideos": "ছবি / ভিডিও",
     "breakdownsTemplate": "বিকল ({{count}})",
     "noBreakdowns": "কোনো বিকল নেই।",
+    "fuelTemplate": "জ্বালানি এন্ট্রি ({{count}})",
+    "noFuel": "এই ট্রিপ শুরু হওয়ার সময় কোনো জ্বালানি ভরার তথ্য নথিভুক্ত করা হয়নি।",
     "mediaTemplate": "মিডিয়া ({{count}})",
     "noMedia": "কোনো ছবি বা ভিডিও নেই।",
     "ongoing": "চলমান"
@@ -317,6 +320,7 @@
       "endTime": "শেষের সময়",
       "startLocation": "শুরুর অবস্থান",
       "endLocation": "শেষের অবস্থান",
+      "fuelFilled": "জ্বালানি ভরা (শুরু)",
       "startOdometer": "শুরুর ওডোমিটার",
       "endOdometer": "শেষের ওডোমিটার",
       "totalKm": "মোট KM",
