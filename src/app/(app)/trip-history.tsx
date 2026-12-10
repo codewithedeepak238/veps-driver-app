@@ -63,7 +63,7 @@ export default function TripHistoryScreen() {
             <View style={styles.footer}>
               <ActivityIndicator size="small" color="#94a3b8" />
             </View>
-          ) : null
+          ) : undefined
         }
         renderItem={({ item }) => {
           const s = STATUS[item.status];

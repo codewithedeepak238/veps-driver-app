@@ -195,7 +195,9 @@
     "noFuel": "এই ট্রিপ শুরু হওয়ার সময় কোনো জ্বালানি ভরার তথ্য নথিভুক্ত করা হয়নি।",
     "mediaTemplate": "মিডিয়া ({{count}})",
     "noMedia": "কোনো ছবি বা ভিডিও নেই।",
-    "ongoing": "চলমান"
+    "ongoing": "চলমান",
+    "hopperEmptied": "খালি করা হপার",
+    "garbageCollected": "সংগৃহীত আবর্জনা"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "সক্রিয় (বিকল বাদে)",
       "breakdownTime": "বিকলের সময়",
       "photosVideos": "ছবি / ভিডিও",
-      "remarks": "মন্তব্য"
+      "remarks": "মন্তব্য",
+      "hopperEmptied": "খালি করা হপার",
+      "garbageCollected": "সংগৃহীত আবর্জনা"
     },
     "location": {
       "label": "বর্তমান অবস্থান (স্বয়ংক্রিয়)",
       "locating": "অবস্থান খোঁজা হচ্ছে…",
       "captured": "অবস্থান ধরা হয়েছে",
       "couldNotGet": "অবস্থান পাওয়া যায়নি"
+    },
+    "hopper": {
+      "title": "হপার খালি গণনা",
+      "capacityHint": "১টি হপার = {{kg}}",
+      "emptied": "খালি করা হপার",
+      "garbageCollected": "সংগৃহীত আবর্জনা",
+      "addButton": "হপার খালি করা হয়েছে +1",
+      "undoTitle": "শেষ হপার সরাবেন?",
+      "undoMessage": "হপার গণনা {{count}} থেকে 1 কমবে।",
+      "undoConfirm": "সরান",
+      "couldNotUpdateTitle": "হপার গণনা আপডেট করা যায়নি"
     }
   },
   "mechanicHome": {

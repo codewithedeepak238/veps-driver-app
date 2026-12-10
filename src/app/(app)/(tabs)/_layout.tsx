@@ -28,7 +28,7 @@ export default function AppLayout() {
         name="index"
         options={{
           title: t('nav.home'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="home" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => <Ionicons name="home" size={size} color={color as string} />,
         }}
       />
       <Tabs.Screen
@@ -36,7 +36,7 @@ export default function AppLayout() {
         options={{
           title: t('nav.trip'),
           tabBarIcon: ({ color, size }) => (
-            <MaterialCommunityIcons name="map-marker-path" size={size + 2} color={color} />
+            <MaterialCommunityIcons name="map-marker-path" size={size + 2} color={color as string} />
           ),
         }}
       />
@@ -44,14 +44,14 @@ export default function AppLayout() {
         name="alerts"
         options={{
           title: t('nav.alerts'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="notifications" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => <Ionicons name="notifications" size={size} color={color as string} />,
         }}
       />
       <Tabs.Screen
         name="profile"
         options={{
           title: t('nav.profile'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="person" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => <Ionicons name="person" size={size} color={color as string} />,
         }}
       />
     </Tabs>

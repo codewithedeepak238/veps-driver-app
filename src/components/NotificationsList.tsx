@@ -107,7 +107,7 @@ export default function NotificationsList({
             <Ionicons name="checkmark-done" size={16} color="#2563eb" />
             <Text style={styles.markAllText}>{t('notifications.markAllAsRead')}</Text>
           </Pressable>
-        ) : null
+        ) : undefined
       }
       ListEmptyComponent={
         <View style={styles.empty}>
@@ -115,7 +115,7 @@ export default function NotificationsList({
           <Text style={styles.emptyText}>{t('notifications.noneYet')}</Text>
         </View>
       }
-      ListFooterComponent={loadingMore ? <View style={styles.footer}><ActivityIndicator size="small" color="#94a3b8" /></View> : null}
+      ListFooterComponent={loadingMore ? <View style={styles.footer}><ActivityIndicator size="small" color="#94a3b8" /></View> : undefined}
       renderItem={({ item }) => {
         const ic = iconFor(item.type);
         return (

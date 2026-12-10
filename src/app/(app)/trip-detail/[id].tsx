@@ -82,6 +82,11 @@ export default function TripDetailScreen() {
           <Row label={t('tripDetail.totalDuration')} value={fmtMins(summary.tripDurationMinutes)} />
           <Row label={t('tripDetail.activeDuration')} value={fmtMins(summary.activeDurationMinutes)} />
           <Row label={t('tripDetail.breakdownTime')} value={fmtMins(summary.breakdownMinutes)} />
+          <Row label={t('tripDetail.hopperEmptied')} value={summary.hopperEmptyCount ?? 0} />
+          <Row
+            label={t('tripDetail.garbageCollected')}
+            value={`${(summary.garbageCollectedKg ?? 0).toLocaleString('en-IN')} kg`}
+          />
           <Row label={t('tripDetail.remarks')} value={summary.remarks} />
         </View>
 

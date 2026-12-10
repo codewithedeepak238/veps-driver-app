@@ -195,7 +195,9 @@
     "noFuel": "इस ट्रिप की शुरुआत में कोई ईंधन भरने की प्रविष्टि दर्ज नहीं की गई।",
     "mediaTemplate": "मीडिया ({{count}})",
     "noMedia": "कोई फ़ोटो या वीडियो नहीं।",
-    "ongoing": "जारी है"
+    "ongoing": "जारी है",
+    "hopperEmptied": "खाली किए गए हॉपर",
+    "garbageCollected": "एकत्रित कचरा"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "सक्रिय (ब्रेकडाउन छोड़कर)",
       "breakdownTime": "ब्रेकडाउन समय",
       "photosVideos": "फ़ोटो / वीडियो",
-      "remarks": "टिप्पणी"
+      "remarks": "टिप्पणी",
+      "hopperEmptied": "खाली किए गए हॉपर",
+      "garbageCollected": "एकत्रित कचरा"
     },
     "location": {
       "label": "वर्तमान स्थान (स्वतः)",
       "locating": "स्थान खोजा जा रहा है…",
       "captured": "स्थान कैप्चर हुआ",
       "couldNotGet": "स्थान प्राप्त नहीं हो सका"
+    },
+    "hopper": {
+      "title": "हॉपर खाली गिनती",
+      "capacityHint": "1 हॉपर = {{kg}}",
+      "emptied": "खाली किए गए हॉपर",
+      "garbageCollected": "एकत्रित कचरा",
+      "addButton": "हॉपर खाली किया +1",
+      "undoTitle": "आखिरी हॉपर हटाएं?",
+      "undoMessage": "हॉपर गिनती {{count}} से 1 कम हो जाएगी।",
+      "undoConfirm": "हटाएं",
+      "couldNotUpdateTitle": "हॉपर गिनती अपडेट नहीं हो सकी"
     }
   },
   "mechanicHome": {

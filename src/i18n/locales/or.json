@@ -195,7 +195,9 @@
     "noFuel": "ଏହି ଟ୍ରିପ୍ ଆରମ୍ଭ ସମୟରେ କୌଣସି ଇନ୍ଧନ ପୂରଣ ଲଗ୍ ହୋଇନଥିଲା।",
     "mediaTemplate": "ମିଡିଆ ({{count}})",
     "noMedia": "କୌଣସି ଫଟୋ କିମ୍ବା ଭିଡିଓ ନାହିଁ।",
-    "ongoing": "ଚାଲିଛି"
+    "ongoing": "ଚାଲିଛି",
+    "hopperEmptied": "ଖାଲି କରାଯାଇଥିବା ହପର",
+    "garbageCollected": "ସଂଗୃହୀତ ଆବର୍ଜନା"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "ସକ୍ରିୟ (ବ୍ରେକଡାଉନ୍ ବାଦ୍ ଦେଇ)",
       "breakdownTime": "ବ୍ରେକଡାଉନ୍ ସମୟ",
       "photosVideos": "ଫଟୋ / ଭିଡିଓ",
-      "remarks": "ମନ୍ତବ୍ୟ"
+      "remarks": "ମନ୍ତବ୍ୟ",
+      "hopperEmptied": "ଖାଲି କରାଯାଇଥିବା ହପର",
+      "garbageCollected": "ସଂଗୃହୀତ ଆବର୍ଜନା"
     },
     "location": {
       "label": "ବର୍ତ୍ତମାନ ସ୍ଥାନ (ସ୍ୱୟଂଚାଳିତ)",
       "locating": "ସ୍ଥାନ ଖୋଜାଯାଉଛି…",
       "captured": "ସ୍ଥାନ ଧରାପଡିଲା",
       "couldNotGet": "ସ୍ଥାନ ମିଳିପାରିଲା ନାହିଁ"
+    },
+    "hopper": {
+      "title": "ହପର ଖାଲି ଗଣନା",
+      "capacityHint": "1 ହପର = {{kg}}",
+      "emptied": "ଖାଲି କରାଯାଇଥିବା ହପର",
+      "garbageCollected": "ସଂଗୃହୀତ ଆବର୍ଜନା",
+      "addButton": "ହପର ଖାଲି କରାଗଲା +1",
+      "undoTitle": "ଶେଷ ହପର ହଟାଇବେ?",
+      "undoMessage": "ହପର ଗଣନା {{count}} ରୁ 1 କମିବ।",
+      "undoConfirm": "ହଟାନ୍ତୁ",
+      "couldNotUpdateTitle": "ହପର ଗଣନା ଅପଡେଟ୍ ହୋଇପାରିଲା ନାହିଁ"
     }
   },
   "mechanicHome": {

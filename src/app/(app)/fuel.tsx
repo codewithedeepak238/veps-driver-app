@@ -74,7 +74,7 @@ export default function FuelScreen() {
                 <Ionicons name="information-circle" size={18} color="#b45309" />
                 <Text style={styles.noTripBannerText}>{t('fuel.startTripToLog')}</Text>
               </View>
-            ) : null
+            ) : undefined
           }
           ListEmptyComponent={
             <View style={styles.empty}>
@@ -88,7 +88,7 @@ export default function FuelScreen() {
               <View style={styles.footer}>
                 <ActivityIndicator size="small" color="#94a3b8" />
               </View>
-            ) : null
+            ) : undefined
           }
           renderItem={({ item }) => {
             const isVehicle = item.target === 'VEHICLE';

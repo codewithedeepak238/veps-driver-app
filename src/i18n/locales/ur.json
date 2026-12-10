@@ -195,7 +195,9 @@
     "noFuel": "اس ٹرپ کے آغاز پر کوئی ایندھن بھرنے کا اندراج نہیں کیا گیا۔",
     "mediaTemplate": "میڈیا ({{count}})",
     "noMedia": "کوئی تصویر یا ویڈیو نہیں۔",
-    "ongoing": "جاری ہے"
+    "ongoing": "جاری ہے",
+    "hopperEmptied": "خالی کیے گئے ہاپر",
+    "garbageCollected": "جمع شدہ کچرا"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "فعال (خرابیوں کے بغیر)",
       "breakdownTime": "خرابی کا وقت",
       "photosVideos": "تصاویر / ویڈیوز",
-      "remarks": "تبصرے"
+      "remarks": "تبصرے",
+      "hopperEmptied": "خالی کیے گئے ہاپر",
+      "garbageCollected": "جمع شدہ کچرا"
     },
     "location": {
       "label": "موجودہ مقام (خودکار)",
       "locating": "مقام تلاش ہو رہا ہے…",
       "captured": "مقام کیپچر ہوا",
       "couldNotGet": "مقام حاصل نہیں ہو سکا"
+    },
+    "hopper": {
+      "title": "ہاپر خالی گنتی",
+      "capacityHint": "1 ہاپر = {{kg}}",
+      "emptied": "خالی کیے گئے ہاپر",
+      "garbageCollected": "جمع شدہ کچرا",
+      "addButton": "ہاپر خالی کیا +1",
+      "undoTitle": "آخری ہاپر ہٹائیں؟",
+      "undoMessage": "ہاپر گنتی {{count}} سے 1 کم ہو جائے گی۔",
+      "undoConfirm": "ہٹائیں",
+      "couldNotUpdateTitle": "ہاپر گنتی اپ ڈیٹ نہیں ہو سکی"
     }
   },
   "mechanicHome": {

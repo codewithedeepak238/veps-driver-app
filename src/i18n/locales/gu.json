@@ -195,7 +195,9 @@
     "noFuel": "આ ટ્રિપ શરૂ થઈ ત્યારે કોઈ ઇંધણ ભરવાની નોંધ કરવામાં આવી નહોતી.",
     "mediaTemplate": "મીડિયા ({{count}})",
     "noMedia": "કોઈ ફોટો કે વિડિઓ નથી.",
-    "ongoing": "ચાલુ છે"
+    "ongoing": "ચાલુ છે",
+    "hopperEmptied": "ખાલી કરેલા હોપર",
+    "garbageCollected": "એકત્ર કરેલો કચરો"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "સક્રિય (ભંગાણ સિવાય)",
       "breakdownTime": "ભંગાણનો સમય",
       "photosVideos": "ફોટા / વિડિઓ",
-      "remarks": "ટિપ્પણીઓ"
+      "remarks": "ટિપ્પણીઓ",
+      "hopperEmptied": "ખાલી કરેલા હોપર",
+      "garbageCollected": "એકત્ર કરેલો કચરો"
     },
     "location": {
       "label": "વર્તમાન સ્થાન (સ્વયં)",
       "locating": "સ્થાન શોધાઈ રહ્યું છે…",
       "captured": "સ્થાન કેપ્ચર થયું",
       "couldNotGet": "સ્થાન મેળવી શકાયું નહીં"
+    },
+    "hopper": {
+      "title": "હોપર ખાલી ગણતરી",
+      "capacityHint": "1 હોપર = {{kg}}",
+      "emptied": "ખાલી કરેલા હોપર",
+      "garbageCollected": "એકત્ર કરેલો કચરો",
+      "addButton": "હોપર ખાલી કર્યો +1",
+      "undoTitle": "છેલ્લો હોપર દૂર કરવો?",
+      "undoMessage": "હોપર ગણતરી {{count}} થી 1 ઘટશે.",
+      "undoConfirm": "દૂર કરો",
+      "couldNotUpdateTitle": "હોપર ગણતરી અપડેટ થઈ શકી નહીં"
     }
   },
   "mechanicHome": {

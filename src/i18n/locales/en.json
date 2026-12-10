@@ -195,7 +195,9 @@
     "noFuel": "No fuel filling was logged when this trip started.",
     "mediaTemplate": "Media ({{count}})",
     "noMedia": "No photos or videos.",
-    "ongoing": "ongoing"
+    "ongoing": "ongoing",
+    "hopperEmptied": "Hoppers emptied",
+    "garbageCollected": "Garbage collected"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "Active (excl. breakdowns)",
       "breakdownTime": "Breakdown time",
       "photosVideos": "Photos / Videos",
-      "remarks": "Remarks"
+      "remarks": "Remarks",
+      "hopperEmptied": "Hoppers emptied",
+      "garbageCollected": "Garbage collected"
     },
     "location": {
       "label": "Current Location (auto)",
       "locating": "Locating…",
       "captured": "Location captured",
       "couldNotGet": "Could not get location"
+    },
+    "hopper": {
+      "title": "Hopper Empty Count",
+      "capacityHint": "1 hopper = {{kg}}",
+      "emptied": "Hoppers emptied",
+      "garbageCollected": "Garbage collected",
+      "addButton": "Hopper Emptied +1",
+      "undoTitle": "Remove last hopper?",
+      "undoMessage": "The hopper count will go down from {{count}} by 1.",
+      "undoConfirm": "Remove",
+      "couldNotUpdateTitle": "Could not update hopper count"
     }
   },
   "mechanicHome": {

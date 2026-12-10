@@ -77,7 +77,7 @@ export default function RequestsScreen() {
               </Text>
             </View>
           }
-          ListFooterComponent={loadingMore ? <View style={styles.footer}><ActivityIndicator size="small" color="#94a3b8" /></View> : null}
+          ListFooterComponent={loadingMore ? <View style={styles.footer}><ActivityIndicator size="small" color="#94a3b8" /></View> : undefined}
           renderItem={({ item }) => {
             const st = STATUS_META[(item.repairStatus ?? 'PENDING') as RepairStatus];
             const isVehicle = item.reason === 'VEHICLE_ISSUE';

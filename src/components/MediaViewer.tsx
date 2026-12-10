@@ -38,7 +38,7 @@ export default function MediaViewer({ item, onClose }: { item: ViewableMedia | n
           {item ? (
             isVideo ? (
               <Pressable onPress={() => {}} style={styles.mediaWrap}>
-                <VideoView player={player} style={styles.media} contentFit="contain" nativeControls allowsFullscreen />
+                <VideoView player={player} style={styles.media} contentFit="contain" nativeControls fullscreenOptions={{ enable: true }} />
               </Pressable>
             ) : (
               <Pressable onPress={() => {}} style={styles.mediaWrap}>

@@ -195,7 +195,9 @@
     "noFuel": "ਇਸ ਟ੍ਰਿਪ ਦੀ ਸ਼ੁਰੂਆਤ ਵੇਲੇ ਕੋਈ ਬਾਲਣ ਭਰਨ ਦੀ ਐਂਟਰੀ ਦਰਜ ਨਹੀਂ ਕੀਤੀ ਗਈ।",
     "mediaTemplate": "ਮੀਡੀਆ ({{count}})",
     "noMedia": "ਕੋਈ ਫੋਟੋ ਜਾਂ ਵੀਡੀਓ ਨਹੀਂ।",
-    "ongoing": "ਜਾਰੀ ਹੈ"
+    "ongoing": "ਜਾਰੀ ਹੈ",
+    "hopperEmptied": "ਖਾਲੀ ਕੀਤੇ ਹੌਪਰ",
+    "garbageCollected": "ਇਕੱਠਾ ਕੀਤਾ ਕੂੜਾ"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "ਸਰਗਰਮ (ਬ੍ਰੇਕਡਾਊਨ ਛੱਡ ਕੇ)",
       "breakdownTime": "ਬ੍ਰੇਕਡਾਊਨ ਸਮਾਂ",
       "photosVideos": "ਫੋਟੋ / ਵੀਡੀਓ",
-      "remarks": "ਟਿੱਪਣੀਆਂ"
+      "remarks": "ਟਿੱਪਣੀਆਂ",
+      "hopperEmptied": "ਖਾਲੀ ਕੀਤੇ ਹੌਪਰ",
+      "garbageCollected": "ਇਕੱਠਾ ਕੀਤਾ ਕੂੜਾ"
     },
     "location": {
       "label": "ਮੌਜੂਦਾ ਟਿਕਾਣਾ (ਸਵੈ)",
       "locating": "ਟਿਕਾਣਾ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…",
       "captured": "ਟਿਕਾਣਾ ਕੈਪਚਰ ਹੋਇਆ",
       "couldNotGet": "ਟਿਕਾਣਾ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋ ਸਕਿਆ"
+    },
+    "hopper": {
+      "title": "ਹੌਪਰ ਖਾਲੀ ਗਿਣਤੀ",
+      "capacityHint": "1 ਹੌਪਰ = {{kg}}",
+      "emptied": "ਖਾਲੀ ਕੀਤੇ ਹੌਪਰ",
+      "garbageCollected": "ਇਕੱਠਾ ਕੀਤਾ ਕੂੜਾ",
+      "addButton": "ਹੌਪਰ ਖਾਲੀ ਕੀਤਾ +1",
+      "undoTitle": "ਆਖਰੀ ਹੌਪਰ ਹਟਾਓ?",
+      "undoMessage": "ਹੌਪਰ ਗਿਣਤੀ {{count}} ਤੋਂ 1 ਘੱਟ ਜਾਵੇਗੀ।",
+      "undoConfirm": "ਹਟਾਓ",
+      "couldNotUpdateTitle": "ਹੌਪਰ ਗਿਣਤੀ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੀ"
     }
   },
   "mechanicHome": {

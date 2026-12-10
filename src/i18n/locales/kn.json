@@ -195,7 +195,9 @@
     "noFuel": "ಈ ಟ್ರಿಪ್ ಪ್ರಾರಂಭವಾದಾಗ ಯಾವುದೇ ಇಂಧನ ತುಂಬಿಸುವಿಕೆ ದಾಖಲಾಗಿಲ್ಲ.",
     "mediaTemplate": "ಮಾಧ್ಯಮ ({{count}})",
     "noMedia": "ಯಾವುದೇ ಫೋಟೋ ಅಥವಾ ವೀಡಿಯೊ ಇಲ್ಲ.",
-    "ongoing": "ನಡೆಯುತ್ತಿದೆ"
+    "ongoing": "ನಡೆಯುತ್ತಿದೆ",
+    "hopperEmptied": "ಖಾಲಿ ಮಾಡಿದ ಹಾಪರ್‌ಗಳು",
+    "garbageCollected": "ಸಂಗ್ರಹಿಸಿದ ಕಸ"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "ಸಕ್ರಿಯ (ಬ್ರೇಕ್‌ಡೌನ್ ಹೊರತುಪಡಿಸಿ)",
       "breakdownTime": "ಬ್ರೇಕ್‌ಡೌನ್ ಸಮಯ",
       "photosVideos": "ಫೋಟೋ / ವೀಡಿಯೊ",
-      "remarks": "ಟಿಪ್ಪಣಿಗಳು"
+      "remarks": "ಟಿಪ್ಪಣಿಗಳು",
+      "hopperEmptied": "ಖಾಲಿ ಮಾಡಿದ ಹಾಪರ್‌ಗಳು",
+      "garbageCollected": "ಸಂಗ್ರಹಿಸಿದ ಕಸ"
     },
     "location": {
       "label": "ಪ್ರಸ್ತುತ ಸ್ಥಳ (ಸ್ವಯಂ)",
       "locating": "ಸ್ಥಳ ಪತ್ತೆ ಮಾಡಲಾಗುತ್ತಿದೆ…",
       "captured": "ಸ್ಥಳ ಸೆರೆಹಿಡಿಯಲಾಗಿದೆ",
       "couldNotGet": "ಸ್ಥಳ ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+    },
+    "hopper": {
+      "title": "ಹಾಪರ್ ಖಾಲಿ ಎಣಿಕೆ",
+      "capacityHint": "1 ಹಾಪರ್ = {{kg}}",
+      "emptied": "ಖಾಲಿ ಮಾಡಿದ ಹಾಪರ್‌ಗಳು",
+      "garbageCollected": "ಸಂಗ್ರಹಿಸಿದ ಕಸ",
+      "addButton": "ಹಾಪರ್ ಖಾಲಿ ಮಾಡಲಾಗಿದೆ +1",
+      "undoTitle": "ಕೊನೆಯ ಹಾಪರ್ ತೆಗೆದುಹಾಕಬೇಕೆ?",
+      "undoMessage": "ಹಾಪರ್ ಎಣಿಕೆ {{count}} ರಿಂದ 1 ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+      "undoConfirm": "ತೆಗೆದುಹಾಕಿ",
+      "couldNotUpdateTitle": "ಹಾಪರ್ ಎಣಿಕೆಯನ್ನು ನವೀಕರಿಸಲಾಗಲಿಲ್ಲ"
     }
   },
   "mechanicHome": {

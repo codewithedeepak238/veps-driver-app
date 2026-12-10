@@ -195,7 +195,9 @@
     "noFuel": "ఈ ట్రిప్ ప్రారంభంలో ఎలాంటి ఇంధన నమోదు జరగలేదు.",
     "mediaTemplate": "మీడియా ({{count}})",
     "noMedia": "ఫోటోలు లేదా వీడియోలు లేవు.",
-    "ongoing": "కొనసాగుతోంది"
+    "ongoing": "కొనసాగుతోంది",
+    "hopperEmptied": "ఖాళీ చేసిన హాపర్లు",
+    "garbageCollected": "సేకరించిన చెత్త"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "క్రియాశీలం (బ్రేక్‌డౌన్‌లు మినహాయించి)",
       "breakdownTime": "బ్రేక్‌డౌన్ సమయం",
       "photosVideos": "ఫోటోలు / వీడియోలు",
-      "remarks": "వ్యాఖ్యలు"
+      "remarks": "వ్యాఖ్యలు",
+      "hopperEmptied": "ఖాళీ చేసిన హాపర్లు",
+      "garbageCollected": "సేకరించిన చెత్త"
     },
     "location": {
       "label": "ప్రస్తుత స్థానం (స్వయంచాలకంగా)",
       "locating": "స్థానాన్ని కనుగొంటోంది…",
       "captured": "స్థానం క్యాప్చర్ చేయబడింది",
       "couldNotGet": "స్థానం పొందడం సాధ్యం కాలేదు"
+    },
+    "hopper": {
+      "title": "హాపర్ ఖాళీ లెక్క",
+      "capacityHint": "1 హాపర్ = {{kg}}",
+      "emptied": "ఖాళీ చేసిన హాపర్లు",
+      "garbageCollected": "సేకరించిన చెత్త",
+      "addButton": "హాపర్ ఖాళీ చేశారు +1",
+      "undoTitle": "చివరి హాపర్ తొలగించాలా?",
+      "undoMessage": "హాపర్ లెక్క {{count}} నుండి 1 తగ్గుతుంది.",
+      "undoConfirm": "తొలగించు",
+      "couldNotUpdateTitle": "హాపర్ లెక్కను నవీకరించలేకపోయాం"
     }
   },
   "mechanicHome": {

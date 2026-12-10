@@ -154,7 +154,7 @@ export default function SideDrawer({
 const styles = StyleSheet.create({
   root: { flex: 1, flexDirection: 'row' },
   flex1: { flex: 1 },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(15,23,42,0.45)' },
+  backdrop: { ...StyleSheet.absoluteFill, backgroundColor: 'rgba(15,23,42,0.45)' },
   panel: {
     width: PANEL,
     backgroundColor: '#fff',

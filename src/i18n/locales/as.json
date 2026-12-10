@@ -195,7 +195,9 @@
     "noFuel": "এই ট্ৰিপ আৰম্ভ হোৱাৰ সময়ত কোনো ইন্ধন ভৰোৱাৰ প্ৰৱিষ্টি লগ কৰা হোৱা নাছিল।",
     "mediaTemplate": "মিডিয়া ({{count}})",
     "noMedia": "কোনো ফটো বা ভিডিঅ' নাই।",
-    "ongoing": "চলি আছে"
+    "ongoing": "চলি আছে",
+    "hopperEmptied": "খালী কৰা হপাৰ",
+    "garbageCollected": "সংগ্ৰহ কৰা আৱৰ্জনা"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "সক্ৰিয় (ব্ৰেকডাউন বাদ দি)",
       "breakdownTime": "ব্ৰেকডাউন সময়",
       "photosVideos": "ফটো / ভিডিঅ'",
-      "remarks": "মন্তব্য"
+      "remarks": "মন্তব্য",
+      "hopperEmptied": "খালী কৰা হপাৰ",
+      "garbageCollected": "সংগ্ৰহ কৰা আৱৰ্জনা"
     },
     "location": {
       "label": "বৰ্তমান স্থান (স্বয়ংক্ৰিয়)",
       "locating": "স্থান বিচাৰি থকা হৈছে…",
       "captured": "স্থান কেপচাৰ কৰা হ'ল",
       "couldNotGet": "স্থান পোৱা নগ'ল"
+    },
+    "hopper": {
+      "title": "হপাৰ খালী গণনা",
+      "capacityHint": "১টা হপাৰ = {{kg}}",
+      "emptied": "খালী কৰা হপাৰ",
+      "garbageCollected": "সংগ্ৰহ কৰা আৱৰ্জনা",
+      "addButton": "হপাৰ খালী কৰা হ’ল +1",
+      "undoTitle": "শেষৰ হপাৰ আঁতৰাব নেকি?",
+      "undoMessage": "হপাৰ গণনা {{count}}ৰ পৰা 1 কমিব।",
+      "undoConfirm": "আঁতৰাওক",
+      "couldNotUpdateTitle": "হপাৰ গণনা আপডেট কৰিব পৰা নগ’ল"
     }
   },
   "mechanicHome": {

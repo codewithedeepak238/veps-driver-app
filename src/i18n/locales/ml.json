@@ -195,7 +195,9 @@
     "noFuel": "ഈ ട്രിപ്പ് ആരംഭിച്ചപ്പോൾ ഇന്ധനം നിറച്ചതായി രേഖപ്പെടുത്തിയിട്ടില്ല.",
     "mediaTemplate": "മീഡിയ ({{count}})",
     "noMedia": "ഫോട്ടോകളോ വീഡിയോകളോ ഇല്ല.",
-    "ongoing": "തുടരുന്നു"
+    "ongoing": "തുടരുന്നു",
+    "hopperEmptied": "കാലിയാക്കിയ ഹോപ്പറുകൾ",
+    "garbageCollected": "ശേഖരിച്ച മാലിന്യം"
   },
   "trip": {
     "startDay": {
@@ -329,13 +331,26 @@
       "activeDuration": "സജീവം (ബ്രേക്ക്ഡൗൺ ഒഴികെ)",
       "breakdownTime": "ബ്രേക്ക്ഡൗൺ സമയം",
       "photosVideos": "ഫോട്ടോ / വീഡിയോ",
-      "remarks": "അഭിപ്രായങ്ങൾ"
+      "remarks": "അഭിപ്രായങ്ങൾ",
+      "hopperEmptied": "കാലിയാക്കിയ ഹോപ്പറുകൾ",
+      "garbageCollected": "ശേഖരിച്ച മാലിന്യം"
     },
     "location": {
       "label": "നിലവിലെ സ്ഥലം (ഓട്ടോ)",
       "locating": "സ്ഥലം കണ്ടെത്തുന്നു…",
       "captured": "സ്ഥലം ക്യാപ്ചർ ചെയ്തു",
       "couldNotGet": "സ്ഥലം ലഭിക്കാനായില്ല"
+    },
+    "hopper": {
+      "title": "ഹോപ്പർ കാലിയാക്കിയ എണ്ണം",
+      "capacityHint": "1 ഹോപ്പർ = {{kg}}",
+      "emptied": "കാലിയാക്കിയ ഹോപ്പറുകൾ",
+      "garbageCollected": "ശേഖരിച്ച മാലിന്യം",
+      "addButton": "ഹോപ്പർ കാലിയാക്കി +1",
+      "undoTitle": "അവസാന ഹോപ്പർ നീക്കണോ?",
+      "undoMessage": "ഹോപ്പർ എണ്ണം {{count}}-ൽ നിന്ന് 1 കുറയും.",
+      "undoConfirm": "നീക്കുക",
+      "couldNotUpdateTitle": "ഹോപ്പർ എണ്ണം അപ്ഡേറ്റ് ചെയ്യാനായില്ല"
     }
   },
   "mechanicHome": {

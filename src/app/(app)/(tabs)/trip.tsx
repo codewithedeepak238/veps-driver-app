@@ -57,9 +57,14 @@ type TripDetail = {
   zone?: { name: string } | null;
   route?: { name: string } | null;
   routes?: TripRoute[];
+  hopperEmptyCount?: number;
   breakdowns: Breakdown[];
   media: Media[];
 };
+
+// One full hopper holds this much garbage (mirrors HOPPER_CAPACITY_KG on the server).
+const HOPPER_CAPACITY_KG = 1500;
+const fmtKg = (kg: number) => `${kg.toLocaleString('en-IN')} kg`;
 type Summary = Record<string, any>;
 type Thumb = { uri: string; type: 'PHOTO' | 'VIDEO'; pending?: boolean };
 
@@ -858,6 +863,29 @@ function ActiveTripView({
     }
   };
 
+  const [hopperBusy, setHopperBusy] = useState(false);
+  const hopperCount = trip.hopperEmptyCount ?? 0;
+
+  const changeHopper = async (delta: 1 | -1) => {
+    if (hopperBusy) return; // one request at a time so quick double-taps don't race
+    setHopperBusy(true);
+    try {
+      const res = await api.post(`/driver/trips/${trip.id}/hopper-empty`, { delta });
+      onTripUpdate(res.data.data.trip);
+    } catch (e: any) {
+      Alert.alert(t('trip.hopper.couldNotUpdateTitle'), apiErrorMessage(e, t('common.pleaseTryAgain')));
+    } finally {
+      setHopperBusy(false);
+    }
+  };
+
+  // Undo is behind a confirm so a stray tap can't silently lower the count.
+  const undoHopper = () =>
+    Alert.alert(t('trip.hopper.undoTitle'), t('trip.hopper.undoMessage', { count: hopperCount }), [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: t('trip.hopper.undoConfirm'), style: 'destructive', onPress: () => changeHopper(-1) },
+    ]);
+
   const resume = async () => {
     setBusy(true);
     try {
@@ -919,6 +947,48 @@ function ActiveTripView({
           </View>
           <View style={{ height: 10 }} />
           <RouteChips routes={(trip.routes ?? []).map((r) => r.name)} />
+        </View>
+
+        <View style={styles.card}>
+          <View style={styles.routesHead}>
+            <Text style={styles.label}>{t('trip.hopper.title')}</Text>
+            <Text style={styles.muted}>{t('trip.hopper.capacityHint', { kg: fmtKg(HOPPER_CAPACITY_KG) })}</Text>
+          </View>
+          <View style={styles.hopperStats}>
+            <View style={styles.hopperStat}>
+              <Text style={styles.hopperValue}>{hopperCount}</Text>
+              <Text style={styles.hopperStatLabel}>{t('trip.hopper.emptied')}</Text>
+            </View>
+            <View style={styles.hopperDivider} />
+            <View style={styles.hopperStat}>
+              <Text style={styles.hopperValue}>{fmtKg(hopperCount * HOPPER_CAPACITY_KG)}</Text>
+              <Text style={styles.hopperStatLabel}>{t('trip.hopper.garbageCollected')}</Text>
+            </View>
+          </View>
+          <View style={styles.hopperActions}>
+            <Pressable
+              onPress={undoHopper}
+              disabled={hopperBusy || hopperCount === 0}
+              style={[styles.hopperUndoBtn, (hopperBusy || hopperCount === 0) && styles.btnDisabled]}
+              accessibilityLabel={t('trip.hopper.undoTitle')}
+            >
+              <Ionicons name="remove" size={22} color="#475569" />
+            </Pressable>
+            <Pressable
+              onPress={() => changeHopper(1)}
+              disabled={hopperBusy}
+              style={[styles.hopperAddBtn, hopperBusy && styles.btnDisabled]}
+            >
+              {hopperBusy ? (
+                <ActivityIndicator color="#fff" />
+              ) : (
+                <>
+                  <MaterialCommunityIcons name="delete-empty-outline" size={20} color="#fff" />
+                  <Text style={styles.hopperAddText}>{t('trip.hopper.addButton')}</Text>
+                </>
+              )}
+            </Pressable>
+          </View>
         </View>
 
         {paused && openBreakdown && (
@@ -1194,6 +1264,8 @@ function TripSummaryView({ summary, onDone }: { summary: Summary; onDone: () => 
     [t('trip.summary.totalDuration'), fmtMins(summary.tripDurationMinutes)],
     [t('trip.summary.activeDuration'), fmtMins(summary.activeDurationMinutes)],
     [t('trip.summary.breakdownTime'), fmtMins(summary.breakdownMinutes)],
+    [t('trip.summary.hopperEmptied'), String(summary.hopperEmptyCount ?? 0)],
+    [t('trip.summary.garbageCollected'), fmtKg(summary.garbageCollectedKg ?? 0)],
     [t('trip.summary.photosVideos'), `${summary.photosUploaded ?? 0} / ${summary.videosUploaded ?? 0}`],
     [t('trip.summary.remarks'), summary.remarks],
   ];
@@ -1358,7 +1430,7 @@ const styles = StyleSheet.create({
   thumbImg: { width: '100%', height: '100%' },
   thumbVideo: { width: '100%', height: '100%', backgroundColor: '#334155', alignItems: 'center', justifyContent: 'center' },
   thumbOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: 'rgba(0,0,0,0.35)',
     alignItems: 'center',
     justifyContent: 'center',
@@ -1428,6 +1500,35 @@ const styles = StyleSheet.create({
     backgroundColor: '#fef2f2',
   },
   endBtnText: { color: '#dc2626', fontSize: 15, fontWeight: '700' },
+
+  hopperStats: { flexDirection: 'row', alignItems: 'center', marginTop: 12, marginBottom: 14 },
+  hopperStat: { flex: 1, alignItems: 'center', gap: 2 },
+  hopperValue: { fontSize: 24, fontWeight: '800', color: '#0f172a' },
+  hopperStatLabel: { fontSize: 12, color: '#64748b' },
+  hopperDivider: { width: 1, alignSelf: 'stretch', backgroundColor: '#eef0f4' },
+  hopperActions: { flexDirection: 'row', gap: 10 },
+  hopperUndoBtn: {
+    width: 54,
+    height: 54,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e2e8f0',
+    backgroundColor: '#f8fafc',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  hopperAddBtn: {
+    flex: 1,
+    height: 54,
+    borderRadius: 12,
+    backgroundColor: '#16a34a',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+  },
+  hopperAddText: { color: '#fff', fontSize: 16, fontWeight: '700' },
+  btnDisabled: { opacity: 0.45 },
 
   modalBackdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.4)', justifyContent: 'flex-end' },
   modalSheet: { backgroundColor: '#f6f8fc', borderTopLeftRadius: 24, borderTopRightRadius: 24, padding: 20, gap: 12 },

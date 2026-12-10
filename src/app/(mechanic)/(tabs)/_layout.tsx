@@ -21,22 +21,22 @@ export default function MechanicTabsLayout() {
     >
       <Tabs.Screen
         name="index"
-        options={{ title: t('nav.home'), tabBarIcon: ({ color, size }) => <Ionicons name="home" size={size} color={color} /> }}
+        options={{ title: t('nav.home'), tabBarIcon: ({ color, size }) => <Ionicons name="home" size={size} color={color as string} /> }}
       />
       <Tabs.Screen
         name="requests"
         options={{
           title: t('nav.requests'),
-          tabBarIcon: ({ color, size }) => <MaterialCommunityIcons name="wrench" size={size + 1} color={color} />,
+          tabBarIcon: ({ color, size }) => <MaterialCommunityIcons name="wrench" size={size + 1} color={color as string} />,
         }}
       />
       <Tabs.Screen
         name="alerts"
-        options={{ title: t('nav.alerts'), tabBarIcon: ({ color, size }) => <Ionicons name="notifications" size={size} color={color} /> }}
+        options={{ title: t('nav.alerts'), tabBarIcon: ({ color, size }) => <Ionicons name="notifications" size={size} color={color as string} /> }}
       />
       <Tabs.Screen
         name="profile"
-        options={{ title: t('nav.profile'), tabBarIcon: ({ color, size }) => <Ionicons name="person" size={size} color={color} /> }}
+        options={{ title: t('nav.profile'), tabBarIcon: ({ color, size }) => <Ionicons name="person" size={size} color={color as string} /> }}
       />
     </Tabs>
   );
